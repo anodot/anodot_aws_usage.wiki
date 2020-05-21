@@ -5,6 +5,7 @@
 * EBS
 * S3
 * ELB
+* NateGateway
 
 ## Installation and package build
 
