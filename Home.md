@@ -5,7 +5,7 @@
 * EBS
 * S3
 * ELB
-* NateGateway
+* NAT Gateway
 
 ## Installation and package build
 
