@@ -8,13 +8,14 @@
 - NatGateway
 - EFS
 - DynamoDB
+- CloudFrontA
 
 ## Installation and package build
 ---
 Some notes before you start: 
-- Building and installation of the lambda file is performed with the make tool via Docker. Please make sure you have a Docker Engine avilable.
-- For creation of the neccessary infratructure we will use terraform (https://www.terraform.io/docs/index.html)
-- All neccessary tasks are described in the Makefile below. 
+- Building and installation of the lambda file is performed with the make tool via Docker. Please make sure you have a Docker Engine available.
+- For creation of the necessary infrastructure we will use terraform (https://www.terraform.io/docs/index.html)
+- All necessary tasks are described in the Makefile below. 
 - To upload the lambda function to AWS you need to create a zip archive with the binary file you've built
 - You should have access to AWS with minimum following permission:
 ``` json
@@ -151,7 +152,7 @@ ap-south-1:
       Unit: None
       Stat:  Average
 ```
-In the example above cloudfront metrcs will be feched and pushed for us-east-1 and EBS and EC2 for ap-south-1
+In the example above CloudFront metrics will be fetched and pushed for us-east-1 and EBS and EC2 for ap-south-1
 
 ### How do I destroy lambda functions ?
 ---
@@ -160,7 +161,7 @@ make terraform-plan-destroy -- to create plan
 
 make terraform-apply-destroy -- to apply destroy
 ```
-### If I want to deploy a function in multiple accounts, how can I distionguish between the metrics ?
+### If I want to deploy a function in multiple accounts, how can I distinguish between the metrics ?
 
 Add variable accountId into **input.tfvars** file and to your metrics will be added property account_id.
 
