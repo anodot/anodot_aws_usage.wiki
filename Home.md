@@ -8,7 +8,7 @@
 - NatGateway
 - EFS
 - DynamoDB
-- CloudFrontA
+- CloudFront
 
 ## Installation and package build
 ---
